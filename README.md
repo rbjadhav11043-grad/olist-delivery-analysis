@@ -36,14 +36,14 @@ Review carrier performance on routes to Rio de Janeiro, and set up an alert when
 - Months with very few orders were left out of the monthly trend.
 
 ## Dashboard
-![Overview](dashboard_page1.png)
+![Overview](dashboard1.png)
 
-![Rio de Janeiro delivery stages](dashboard_page2.png)
+![Rio de Janeiro delivery stages](dashboard2.png)
 
 ## Files
 - `fi1.py`: data exploration in Python
 - `analysis.sql`: SQL queries behind the findings
-- `prrr.pbix`: Power BI dashboard
+- `Prr1.pbix`: Power BI dashboard
 
 ## How to run
 1. Download the dataset from Kaggle and unzip it.
